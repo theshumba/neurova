@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --color-void: #0B0B09;
+  --color-loam: #1A1710;
+  --color-bark: #2A2620;
+  --color-amber: #C4956A;
+  --color-moss: #7D8E63;
+  --color-bone: #E8E2D6;
+
+  --font-sans: "Plus Jakarta Sans", "DM Sans", ui-sans-serif, system-ui,
+    sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}

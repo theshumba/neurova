@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+  <!-- Neural connections -->
+  <line x1="4" y1="4" x2="12" y2="6" stroke="#C4956A" stroke-width="1" stroke-opacity="0.6"/>
+  <line x1="4" y1="4" x2="6" y2="12" stroke="#C4956A" stroke-width="1" stroke-opacity="0.6"/>
+  <line x1="12" y1="6" x2="6" y2="12" stroke="#C4956A" stroke-width="1" stroke-opacity="0.6"/>
+  <line x1="12" y1="6" x2="10" y2="13" stroke="#C4956A" stroke-width="1" stroke-opacity="0.6"/>
+  <line x1="6" y1="12" x2="10" y2="13" stroke="#C4956A" stroke-width="1" stroke-opacity="0.6"/>
+  <!-- Neural nodes -->
+  <circle cx="4" cy="4" r="2" fill="#C4956A"/>
+  <circle cx="12" cy="6" r="2" fill="#C4956A"/>
+  <circle cx="6" cy="12" r="1.8" fill="#C4956A"/>
+  <circle cx="10" cy="13" r="1.5" fill="#C4956A"/>
+</svg>

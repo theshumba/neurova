@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "Neurova — Stay Sharp in the Age of AI",
+  "description": "Cognitive fitness training that monitors your AI tool usage and keeps your brain sharp with neuroscience-designed challenges.",
+  "version": "1.0.0",
+  "permissions": ["storage", "alarms", "tabs", "activeTab"],
+  "background": {
+    "service_worker": "src/background/index.ts",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://www.perplexity.ai/*",
+        "https://perplexity.ai/*",
+        "https://copilot.microsoft.com/*",
+        "https://github.com/copilot*",
+        "https://chat.deepseek.com/*",
+        "https://deepseek.com/*",
+        "https://grok.x.ai/*",
+        "https://x.com/i/grok*",
+        "https://chat.mistral.ai/*",
+        "https://mistral.ai/*"
+      ],
+      "js": ["src/content/index.ts"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "src/dashboard/popup.html",
+    "default_icon": {
+      "16": "public/icon16.svg",
+      "48": "public/icon48.svg",
+      "128": "public/icon128.svg"
+    }
+  },
+  "icons": {
+    "16": "public/icon16.svg",
+    "48": "public/icon48.svg",
+    "128": "public/icon128.svg"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["src/dashboard/index.html"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
